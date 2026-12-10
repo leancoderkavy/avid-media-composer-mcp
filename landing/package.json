@@ -26,7 +26,7 @@
     "typescript": "^5"
   },
   "overrides": {
-    "minimatch": "^11.0.5",
+    "minimatch": "^11.0.12",
     "postcss": "^8.5.23",
     "sharp": "^0.35.4"
   }
