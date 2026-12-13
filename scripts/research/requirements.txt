@@ -1,2 +1,2 @@
-protobuf==7.36.2
+protobuf==7.37.0
 h2==4.4.1
